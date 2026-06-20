@@ -1,0 +1,6 @@
+name: SilentJoin
+version: '${version}'
+
+main: dev.nxtolli.silentJoin.SilentJoin
+api-version: '26.2'
+load: POSTWORLD
